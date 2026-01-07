@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "node --test test/**/*.test.js",
-    "lint": "standard"
+    "lint": "eslint .",
+    "lint:fix": "eslint --fix ."
   },
   "precommit": [
     "lint",
@@ -28,10 +29,11 @@
   },
   "homepage": "https://github.com/pinojs/pino-sapling#readme",
   "devDependencies": {
+    "eslint": "^9.39.2",
     "fastbench": "^1.0.1",
     "flush-write-stream": "^1.0.2",
-    "pre-commit": "^1.2.2",
-    "standard": "^9.0.0"
+    "neostandard": "^0.12.2",
+    "pre-commit": "^1.2.2"
   },
   "dependencies": {
     "pump": "^1.0.2",

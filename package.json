@@ -29,11 +29,11 @@
   },
   "homepage": "https://github.com/pinojs/pino-sapling#readme",
   "devDependencies": {
+    "@fastify/pre-commit": "^2.2.1",
     "eslint": "^9.39.2",
     "fastbench": "^1.0.1",
     "flush-write-stream": "^1.0.2",
-    "neostandard": "^0.12.2",
-    "pre-commit": "^1.2.2"
+    "neostandard": "^0.12.2"
   },
   "dependencies": {
     "pump": "^1.0.2",

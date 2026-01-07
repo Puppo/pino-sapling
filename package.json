@@ -4,7 +4,7 @@
   "description": "A template repository for Pino modules",
   "main": "index.js",
   "scripts": {
-    "test": "tap --no-cov 'test/**/*.test.js'",
+    "test": "node --test test/**/*.test.js",
     "lint": "standard"
   },
   "precommit": [
@@ -31,8 +31,7 @@
     "fastbench": "^1.0.1",
     "flush-write-stream": "^1.0.2",
     "pre-commit": "^1.2.2",
-    "standard": "^9.0.0",
-    "tap": "^10.2.2"
+    "standard": "^9.0.0"
   },
   "dependencies": {
     "pump": "^1.0.2",
